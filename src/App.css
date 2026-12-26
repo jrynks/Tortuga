@@ -538,6 +538,7 @@ body {
   box-shadow: var(--shadow-hero);
   background-color: #0b141f;
   isolation: isolate;
+  z-index: 20;
 }
 
 .harbor-hero::before {
@@ -619,6 +620,7 @@ body {
   background-color: #0b141f;
   box-shadow: var(--shadow-card);
   isolation: isolate;
+  z-index: 20;
 }
 
 .compact-harbor-bar::before {
@@ -1360,7 +1362,9 @@ select {
 }
 
 .name-cell {
-  max-width: 440px;
+  width: 100%;
+  min-width: 200px;
+  max-width: 0;
 }
 
 .name-wrap {
